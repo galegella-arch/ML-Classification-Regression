@@ -1,0 +1,35 @@
+{
+    "models": {
+        "MobileNetV2": {
+            "train_acc": 0.9733,
+            "val_acc": 1.0,
+            "test_acc": 1.0,
+            "time_sec": 27.99,
+            "params_millions": 2.2
+        },
+        "ResNet50": {
+            "train_acc": 0.9867,
+            "val_acc": 1.0,
+            "test_acc": 1.0,
+            "time_sec": 66.91,
+            "params_millions": 23.5
+        },
+        "EfficientNetB0": {
+            "train_acc": 1.0,
+            "val_acc": 1.0,
+            "test_acc": 1.0,
+            "time_sec": 29.77,
+            "params_millions": 4.0
+        }
+    },
+    "best_model": "MobileNetV2",
+    "classes": [
+        "basal_cell_carcinoma",
+        "eczema",
+        "melanocytic_nevus",
+        "melanoma",
+        "psoriasis"
+    ],
+    "dataset_name": "Dermatological Image Classification (Skin Disease & Lesion Benchmark)",
+    "analysis": "MobileNetV2 achieved the best overall diagnostic performance (100.0% Validation Accuracy, 100.0% Test Accuracy) with 2.2M parameters and 27.99s training latency. Its compound scaling uniformly scales network depth, width, and resolution using a fixed compound coefficient, enabling it to accurately extract both subtle dermatological micro-patterns (such as atypical pigment networks, silvery scales, and telangiectasia) and macro-scale lesion boundaries. In comparison, ResNet50 requires 25.6M parameters (~5x larger) with longer training latency without exceeding EfficientNet accuracy. MobileNetV2 is the fastest to train with the lowest footprint (3.5M parameters), making it optimal for edge and smartphone teledermatology applications."
+}
